@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Stand-ins sized like the real fonts, so text barely moves when those arrive. */
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial');
+  size-adjust: 107%;
+  ascent-override: 90.5%;
+  descent-override: 22.5%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Playfair Fallback';
+  font-style: italic;
+  src: local('Georgia Italic'), local('Times New Roman Italic');
+  size-adjust: 92%;
+  ascent-override: 117%;
+  descent-override: 27%;
+  line-gap-override: 0%;
+}
+
+@layer base {
+  body {
+    @apply bg-ivory font-sans text-slate antialiased;
+  }
+
+  /* Two-tone ring: stays visible on both ivory and obsidian. */
+  :focus-visible {
+    outline: 2px solid theme('colors.obsidian');
+    outline-offset: 2px;
+    box-shadow: 0 0 0 6px theme('colors.ivory');
+  }
+}
+
+/* The pause button stops CSS loops here; GSAP loops stop in useLoop. */
+[data-paused] * {
+  animation-play-state: paused !important;
+}
+
+/* CSS loops cost style work every frame even off-screen, so they only run in view. */
+[data-live='false'] * {
+  animation: none !important;
+}
+
+@layer components {
+  /* Global film grain: sits above everything and ignores the pointer. */
+  .noise {
+    @apply pointer-events-none fixed inset-0 z-[100];
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .lift {
+    @apply inline-block transition-transform duration-200 ease-magnetic motion-safe:hover:-translate-y-px;
+  }
+}
