@@ -1,4 +1,4 @@
-# Livrexpress
+# LivrExpress
 
 A bilingual (English and French) landing page for a fictional 2-hour parcel delivery service in Kampala. It is a portfolio demo: no deliveries are booked and nothing is sent.
 

@@ -1,6 +1,6 @@
 export default {
   meta: {
-    title: 'Livrexpress: 2-hour parcel delivery in Kampala',
+    title: 'LivrExpress: 2-hour parcel delivery in Kampala',
     description:
       'A fictional demo project: 2-hour parcel delivery across Kampala, with tracking and scheduled pickups.',
   },
@@ -10,14 +10,14 @@ export default {
   cta: { label: 'Request delivery', short: 'Request' },
   demo: {
     title: 'This is a demo',
-    body: 'Livrexpress is a fictional project, so no delivery has been booked and nothing was sent.',
+    body: 'LivrExpress is a fictional project, so no delivery has been booked and nothing was sent.',
     close: 'Got it',
   },
   nav: { features: 'Features', manifesto: 'Manifesto', protocol: 'Protocol' },
   hero: {
     lead: 'Speed meets',
     drama: 'Precision.',
-    sub: 'Livrexpress delivers parcels across Kampala in 2 hours.',
+    sub: 'LivrExpress delivers parcels across Kampala in 2 hours.',
   },
   features: {
     shuffler: {
@@ -54,6 +54,6 @@ export default {
     explore: 'Explore',
     service: 'Service',
     status: 'Demo mode',
-    note: 'Demo project. Livrexpress is a fictional brand and makes no real deliveries.',
+    note: 'Demo project. LivrExpress is a fictional brand and makes no real deliveries.',
   },
 }

@@ -1,7 +1,7 @@
 // The escape sequence for a non-breaking space appears before colons and inside "2 heures".
 export default {
   meta: {
-    title: 'Livrexpress\u00a0: livraison de colis en 2\u00a0heures à Kampala',
+    title: 'LivrExpress\u00a0: livraison de colis en 2\u00a0heures à Kampala',
     description:
       'Un projet de démonstration fictif\u00a0: livraison de colis en 2\u00a0heures dans tout Kampala, avec suivi et collectes planifiées.',
   },
@@ -10,14 +10,14 @@ export default {
   cta: { label: 'Demander une livraison', short: 'Demander' },
   demo: {
     title: 'Ceci est une démo',
-    body: 'Livrexpress est un projet fictif\u00a0: aucune livraison n’a été réservée et rien n’a été envoyé.',
+    body: 'LivrExpress est un projet fictif\u00a0: aucune livraison n’a été réservée et rien n’a été envoyé.',
     close: 'Compris',
   },
   nav: { features: 'Atouts', manifesto: 'Manifeste', protocol: 'Protocole' },
   hero: {
     lead: 'Vitesse et',
     drama: 'précision.',
-    sub: 'Livrexpress livre vos colis dans tout Kampala en 2\u00a0heures.',
+    sub: 'LivrExpress livre vos colis dans tout Kampala en 2\u00a0heures.',
   },
   features: {
     shuffler: {
@@ -58,6 +58,6 @@ export default {
     explore: 'Explorer',
     service: 'Service',
     status: 'Mode démo',
-    note: 'Projet de démonstration. Livrexpress est une marque fictive et n’effectue aucune livraison réelle.',
+    note: 'Projet de démonstration. LivrExpress est une marque fictive et n’effectue aucune livraison réelle.',
   },
 }

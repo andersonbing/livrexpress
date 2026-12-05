@@ -1,5 +1,5 @@
 // Not translated.
-export const brandName = 'Livrexpress'
+export const brandName = 'LivrExpress'
 
 const unsplash = (id, quality) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=${quality}`
